@@ -1,2 +1,2 @@
 # practical-cybersecurity-awareness
-Cyber Security Awareness
+A practical guide to everyday cybersecurity awareness, MFA and endpoint security
